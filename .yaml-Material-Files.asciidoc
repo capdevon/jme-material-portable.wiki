@@ -216,4 +216,4 @@ a| Enable color writing
 
 
 <<link-javadoc>> 
-:link: https://javadoc.jmonkeyengine.org/v3.6.1-stable/com/jme3/material/RenderState.html
+:link: https://javadoc.jmonkeyengine.org/v3.4.1-stable
