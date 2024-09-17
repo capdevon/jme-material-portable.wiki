@@ -71,10 +71,23 @@ This is how you use the prepared .j3m Material on a Spatial.
 Since you have saved the .json file to your project's Assets directory, the .json path is relative to `MyGame/src/assets/…`.
 
 ```java
+// Register a JsonMaterialLoader for json files
 assetManager.registerLoader(JsonMaterialLoader.class, "json");
+// Load the material definition file (.json)
 Material mat = assetManager.loadMaterial("Materials/SimpleBump.json");
+// Load the 3D model (.j3o) file
 Spatial myGeometry = assetManager.loadModel("Models/Teapot/Teapot.j3o");
+// Apply the bump map material to the geometry
 myGeometry.setMaterial(mat);
+```
+
+This snippet demonstrates how to load a material from a JSON file without caching the AssetKey.
+
+```java
+// Create a JsonMaterialLoader instance
+JsonMaterialLoader loader = new JsonMaterialLoader();
+// Load the material from the JSON file
+Material mat = loader.loadMaterial(assetManager, new JsonMaterialKey("Materials/SimpleBump.json"));
 ```
 
 === Data Types
