@@ -207,12 +207,13 @@ a| link:{link-javadoc}/com/jme3/material/RenderState.html#setPolyOffset-float-fl
 a|(Float, Float)
 a| Set the polygon offset factor and units
 
-//a| link:{link-javadoc}/com/jme3/material/RenderState.html#setColorWrite-boolean-[ColorWrite]
-a| <<link-javadoc>>/com/jme3/material/RenderState.html#setColorWrite-boolean-[ColorWrite]
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setColorWrite-boolean-[ColorWrite]
 a|(Boolean)
 a| Enable color writing
 
 |===
+
+
 
 <<link-javadoc>> 
 :link: https://javadoc.jmonkeyengine.org/v3.6.1-stable/com/jme3/material/RenderState.html
