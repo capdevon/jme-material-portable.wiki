@@ -43,8 +43,6 @@ public class Test_JmeConverter extends SimpleApplication {
     public void simpleInitApp() {
         Spatial myModel = assetManager.loadModel(ASSET_PATH + "/" + MODEL + ".gltf");
 
-        removeEmptyNode(myModel);
-
         String dirName = RESOURCES_PATH + ASSET_PATH;
         myModel.depthFirstTraversal(new SceneGraphVisitorAdapter() {
             @Override
