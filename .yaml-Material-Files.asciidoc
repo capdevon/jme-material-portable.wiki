@@ -51,10 +51,23 @@ This is how you use the prepared .j3m Material on a Spatial.
 Since you have saved the .yaml file to your project's Assets directory, the .yaml path is relative to `MyGame/src/assets/…`.
 
 ```java
+// Register a YamlMaterialLoader for yamlfiles
 assetManager.registerLoader(YamlMaterialLoader.class, "yaml");
+// Load the material definition file (.yaml)
 Material mat = assetManager.loadMaterial("Materials/SimpleBump.yaml");
+// Load the 3D model (.j3o) file
 Spatial myGeometry = assetManager.loadModel("Models/Teapot/Teapot.j3o");
+// Apply the bump map material to the geometry
 myGeometry.setMaterial(mat);
+```
+
+This snippet demonstrates how to load a material from a YAML file without caching the AssetKey.
+
+```java
+// Create a YamlMaterialLoader instance
+YamlMaterialLoader loader = new YamlMaterialLoader();
+// Load the material from the YAML file
+Material mat = loader.loadMaterial(assetManager, new YamlMaterialKey("Materials/SimpleBump.yaml"));
 ```
 
 === Data Types
