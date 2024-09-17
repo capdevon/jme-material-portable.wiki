@@ -213,4 +213,5 @@ a| Enable color writing
 
 |===
 
-<<link-javadoc>> :link: https://javadoc.jmonkeyengine.org/v3.6.1-stable/
+<<link-javadoc>> 
+:link: https://javadoc.jmonkeyengine.org/v3.6.1-stable/
