@@ -56,3 +56,96 @@ Material mat = assetManager.loadMaterial("Materials/SimpleBump.yaml");
 Spatial myGeometry = assetManager.loadModel("Models/Teapot/Teapot.j3o");
 myGeometry.setMaterial(mat);
 ```
+
+=== Data Types
+
+All data types (except Color) are specified in com.jme3.shader.VarType.
+"`Color`" is specified as Vector4 in J3MLoader.java.
+[cols="3", options="header"]
+|===
+
+|Name
+|jME Java class
+|.j3m file syntax
+
+| Float
+| (basic Java type)
+| a float (e.g. 0.72) , no comma or parentheses
+
+| Vector2
+| `com.jme3.math.Vector2f`
+| Two floats, no comma or parentheses
+
+| Vector3
+| `com.jme3.math.Vector3f`
+| Three floats, no comma or parentheses
+
+| Vector4
+| `com.jme3.math.Vector4f`
+| Four floats, no comma or parentheses
+
+| Texture2D
+| `com.jme3.texture.Texture2D`
+| Path to texture in `assets` directory, no quotation marks
+
+| Texture3D
+| `com.jme3.texture.Texture3D`
+| Same as texture 2D except it is interpreted as a 3D texture
+
+| TextureCubeMap
+| `com.jme3.texture.TextureCubeMap`
+| Same as texture 2D except it is interpreted as a cubemap texture
+
+| Boolean
+| (basic Java type)
+| `true` or `false`
+
+| Int
+| (basic Java type)
+| Integer number, no comma or parentheses
+
+| Color
+| `com.jme3.math.ColorRGBA`
+| Four floats, no comma or parentheses
+
+| FloatArray
+|
+| (Currently not supported in J3M)
+
+| Vector2Array
+|
+| (Currently not supported in J3M)
+
+| Vector3Array
+|
+| (Currently not supported in J3M)
+
+| Vector4Array
+|
+| (Currently not supported in J3M)
+
+| Matrix3
+|
+| (Currently not supported in J3M)
+
+| Matrix4
+|
+| (Currently not supported in J3M)
+
+| Matrix3Array
+|
+| (Currently not supported in J3M)
+
+| Matrix4Array
+|
+| (Currently not supported in J3M)
+
+| TextureBuffer
+|
+| (Currently not supported in J3M)
+
+| TextureArray
+|
+| (Currently not supported in J3M)
+
+|===
