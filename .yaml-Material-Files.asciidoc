@@ -70,23 +70,23 @@ All data types (except Color) are specified in com.jme3.shader.VarType.
 
 | Float
 | (basic Java type)
-| a float (e.g. 0.72) , no comma or parentheses
+| a float, e.g. 0.72
 
 | Vector2
 | `com.jme3.math.Vector2f`
-| Two floats, no comma or parentheses
+| Two floats, e.g. [0.2, 0.2]
 
 | Vector3
 | `com.jme3.math.Vector3f`
-| Three floats, no comma or parentheses
+| Three floats, e.g. [0.4, 0.4, 0.4]
 
 | Vector4
 | `com.jme3.math.Vector4f`
-| Four floats, no comma or parentheses
+| Four floats, e.g. [0.2, 0.2, 0.2, 1.0]
 
 | Texture2D
 | `com.jme3.texture.Texture2D`
-| Path to texture in `assets` directory, no quotation marks
+| Path to texture in `assets` directory
 
 | Texture3D
 | `com.jme3.texture.Texture3D`
@@ -102,11 +102,11 @@ All data types (except Color) are specified in com.jme3.shader.VarType.
 
 | Int
 | (basic Java type)
-| Integer number, no comma or parentheses
+| Integer number, e.g. 1
 
 | Color
 | `com.jme3.math.ColorRGBA`
-| Four floats, no comma or parentheses
+| Four floats, e.g. [0.5, 0.5, 0.5, 1.0]
 
 | FloatArray
 |
