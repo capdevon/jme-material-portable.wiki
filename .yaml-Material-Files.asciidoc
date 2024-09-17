@@ -8,7 +8,6 @@
 ---
 material: 
   name: "MyMaterial"
-  #def: "Common/MatDefs/Light/Lighting.j3md"
   def: "MatDefs/New/Lighting.yaml"
   materialParameters: 
   - name: "ParallaxHeight"
