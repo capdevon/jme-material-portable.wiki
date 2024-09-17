@@ -51,7 +51,7 @@ This is how you use the prepared .j3m Material on a Spatial.
 Since you have saved the .yaml file to your project's Assets directory, the .yaml path is relative to `MyGame/src/assets/…`.
 
 ```java
-// Register a YamlMaterialLoader for yamlfiles
+// Register a YamlMaterialLoader for yaml files
 assetManager.registerLoader(YamlMaterialLoader.class, "yaml");
 // Load the material definition file (.yaml)
 Material mat = assetManager.loadMaterial("Materials/SimpleBump.yaml");
