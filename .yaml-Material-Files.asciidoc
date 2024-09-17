@@ -166,7 +166,7 @@ All data types (except Color) are specified in com.jme3.shader.VarType.
 
 === Syntax for Additional Render States
 
-*  A Boolean can be "`On`" or "`Off`"
+*  A Boolean can be `"y, yes, true, on"` or `"n, no, false, off"`
 *  Float is "`123.0`" etc
 *  Enum - values depend on the enum
 
