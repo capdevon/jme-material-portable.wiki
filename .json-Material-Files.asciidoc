@@ -169,3 +169,52 @@ All data types (except Color) are specified in com.jme3.shader.VarType.
 | (Currently not supported in J3M)
 
 |===
+
+=== Syntax for Additional Render States
+
+*  A Boolean can be "`On`" or "`Off`"
+*  Float is "`123.0`" etc
+*  Enum - values depend on the enum
+
+See the link:{link-javadoc}/com/jme3/material/RenderState.html[RenderState] javadoc for a detailed explanation of render states.
+[cols="3", options="header"]
+|===
+
+a|Name
+a|Type
+a|Purpose
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setWireframe-boolean-[Wireframe]
+a|(Boolean)
+a| Enable wireframe rendering mode
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setFaceCullMode-com.jme3.material.RenderState.FaceCullMode-[FaceCull]
+a|(Enum: FaceCullMode)
+a| Set face culling mode (Off, Front, Back, FrontAndBack)
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setDepthWrite-boolean-[DepthWrite]
+a|(Boolean)
+a| Enable writing depth to the depth buffer
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setDepthTest-boolean-[DepthTest]
+a|(Boolean)
+a| Enable depth testing
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setBlendMode-com.jme3.material.RenderState.BlendMode-[Blend]
+a|(Enum: BlendMode)
+a| Set the blending mode
+
+a| link:{link-javadoc}/com/jme3/material/Material.html#setFloat-java.lang.String-float-[AlphaDiscardThreshold]
+a|(Float)
+a| Set the alpha testing alpha falloff value (if set, it will enable alpha testing) +
+ mat.setFloat("AlphaDiscardThreshold", 2f);
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setPolyOffset-float-float-[PolyOffset]
+a|(Float, Float)
+a| Set the polygon offset factor and units
+
+a| link:{link-javadoc}/com/jme3/material/RenderState.html#setColorWrite-boolean-[ColorWrite]
+a|(Boolean)
+a| Enable color writing
+
+|===
